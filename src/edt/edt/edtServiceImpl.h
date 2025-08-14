@@ -130,7 +130,7 @@ private:
 /**
  *  @brief Implementation of edt::Service for box editing
  */
-class BoxService
+class EDT_PUBLIC BoxService
   : public ShapeEditService
 {
 public:
@@ -331,4 +331,3 @@ private:
 }
 
 #endif
-
